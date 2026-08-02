@@ -257,8 +257,9 @@ app.post('/api/auth/send-otp', async (req, res) => {
       if (sent.mode === 'live') {
         deliveryNote = `OTP sent to ${contact.value}.`;
       } else {
+        // Show code on screen when email delivery falls back (Render SMTP blocks, etc.)
         devCodes.email = code;
-        deliveryNote = '';
+        deliveryNote = 'Email delivery unavailable — use the on-screen code.';
       }
     } else {
       await sendWhatsAppOtp(contact.value, code);
@@ -269,7 +270,14 @@ app.post('/api/auth/send-otp', async (req, res) => {
       }
     }
   } catch (err) {
-    return res.status(502).json({ error: err.message || 'Could not send OTP.' });
+    // Still allow login via on-screen code if provider throws
+    console.error('[auth] send-otp delivery error:', err.message);
+    if (contact.type === 'email') {
+      devCodes.email = code;
+      deliveryNote = 'Could not email OTP — use the on-screen code.';
+    } else {
+      return res.status(502).json({ error: err.message || 'Could not send OTP.' });
+    }
   }
 
   res.json({

@@ -1,13 +1,8 @@
 /**
  * Email — OTP + reports.
- * Priority: Gmail SMTP (can email any candidate) → Resend → on-screen fallback.
- *
- * Resend with onboarding@resend.dev can ONLY email your Resend account inbox.
- * To email any candidate either:
- *   A) Verify a domain at resend.com/domains and set RESEND_FROM_EMAIL, or
- *   B) Set GMAIL_USER + GMAIL_APP_PASSWORD (Google App Password).
+ * Priority on Render: Resend (HTTPS) first — SMTP ports are often blocked.
+ * Local: Gmail SMTP works well; Resend as backup.
  */
-
 import { Resend } from 'resend';
 import nodemailer from 'nodemailer';
 
@@ -17,6 +12,10 @@ export function emailConfigured() {
 
 function gmailConfigured() {
   return Boolean(process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD);
+}
+
+function onRender() {
+  return Boolean(process.env.RENDER || process.env.RENDER_EXTERNAL_URL);
 }
 
 function getResend() {
@@ -32,32 +31,57 @@ function isResendRecipientRestriction(error) {
   return /only send testing emails|verify a domain|not authorized to send/i.test(msg);
 }
 
+async function withTimeout(promise, ms, label) {
+  let timer;
+  try {
+    return await Promise.race([
+      promise,
+      new Promise((_, reject) => {
+        timer = setTimeout(() => reject(new Error(`${label} timed out after ${ms}ms`)), ms);
+      }),
+    ]);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function sendViaGmail({ to, subject, html, text }) {
   const transporter = nodemailer.createTransport({
     service: 'gmail',
     auth: {
       user: process.env.GMAIL_USER,
-      pass: process.env.GMAIL_APP_PASSWORD,
+      pass: String(process.env.GMAIL_APP_PASSWORD || '').replace(/\s+/g, ''),
     },
+    connectionTimeout: 8000,
+    greetingTimeout: 8000,
+    socketTimeout: 12000,
   });
-  const info = await transporter.sendMail({
-    from: `IndusCadre <${process.env.GMAIL_USER}>`,
-    to,
-    subject,
-    html,
-    text,
-  });
+  const info = await withTimeout(
+    transporter.sendMail({
+      from: `IndusCadre <${process.env.GMAIL_USER}>`,
+      to,
+      subject,
+      html,
+      text,
+    }),
+    15000,
+    'Gmail SMTP'
+  );
   return { id: info.messageId };
 }
 
 async function sendViaResend({ to, subject, html, text }) {
-  const { data, error } = await getResend().emails.send({
-    from: fromAddress(),
-    to: [to],
-    subject,
-    html,
-    text,
-  });
+  const { data, error } = await withTimeout(
+    getResend().emails.send({
+      from: fromAddress(),
+      to: [to],
+      subject,
+      html,
+      text,
+    }),
+    15000,
+    'Resend'
+  );
   if (error) {
     const err = new Error(error.message || 'Resend send failed');
     err.resend = error;
@@ -82,35 +106,38 @@ export async function sendEmailOtp(to, code) {
     </div>
   `;
   const text = `Your IndusCadre verification code is ${otp}. Valid for 5 minutes.`;
+  const payload = { to, subject, html, text };
 
-  // 1) Gmail — works for any recipient
-  if (gmailConfigured()) {
-    try {
-      const sent = await sendViaGmail({ to, subject, html, text });
-      console.log(`[email] OTP emailed via Gmail to ${to} (${sent.id})`);
-      return { ok: true, mode: 'live', provider: 'gmail', id: sent.id };
-    } catch (err) {
-      console.error('[email] Gmail OTP failed:', err.message);
-      // fall through to Resend
+  // On Render, try Resend (HTTPS) first — outbound SMTP is often blocked.
+  const order = onRender()
+    ? ['resend', 'gmail']
+    : ['gmail', 'resend'];
+
+  for (const provider of order) {
+    if (provider === 'gmail' && gmailConfigured()) {
+      try {
+        const sent = await sendViaGmail(payload);
+        console.log(`[email] OTP via Gmail to ${to} (${sent.id})`);
+        return { ok: true, mode: 'live', provider: 'gmail', id: sent.id };
+      } catch (err) {
+        console.error('[email] Gmail OTP failed:', err.message);
+      }
+    }
+    if (provider === 'resend' && process.env.RESEND_API_KEY) {
+      try {
+        const sent = await sendViaResend(payload);
+        console.log(`[email] OTP via Resend to ${to} (${sent.id})`);
+        return { ok: true, mode: 'live', provider: 'resend', id: sent.id };
+      } catch (err) {
+        console.error('[email] Resend OTP failed for', to, ':', err.message);
+        if (!err.restriction) {
+          // keep trying other providers / fallback
+        }
+      }
     }
   }
 
-  // 2) Resend
-  if (process.env.RESEND_API_KEY) {
-    try {
-      const sent = await sendViaResend({ to, subject, html, text });
-      console.log(`[email] OTP emailed via Resend to ${to} (${sent.id})`);
-      return { ok: true, mode: 'live', provider: 'resend', id: sent.id };
-    } catch (err) {
-      console.error('[email] Resend OTP failed for', to, ':', err.message);
-      if (!err.restriction) throw new Error(err.message || 'Could not send email OTP.');
-      // Domain restriction — fall through to on-screen code
-      console.log(`\n  [FALLBACK] Email OTP for ${to}: ${otp}\n`);
-    }
-  } else if (!gmailConfigured()) {
-    console.log(`\n  [DEV] Email OTP for ${to}: ${otp}\n`);
-  }
-
+  console.log(`\n  [FALLBACK] Email OTP for ${to}: ${otp}\n`);
   return { ok: true, mode: 'fallback', shownCode: otp };
 }
 
@@ -122,23 +149,24 @@ export async function sendEmailReport(to, { name, subject, html, text }) {
     text: text || undefined,
   };
 
-  if (gmailConfigured()) {
-    try {
-      const sent = await sendViaGmail(payload);
-      return { ok: true, mode: 'live', provider: 'gmail', id: sent.id };
-    } catch (err) {
-      console.error('[email] Gmail report failed:', err.message);
+  const order = onRender() ? ['resend', 'gmail'] : ['gmail', 'resend'];
+  for (const provider of order) {
+    if (provider === 'gmail' && gmailConfigured()) {
+      try {
+        const sent = await sendViaGmail(payload);
+        return { ok: true, mode: 'live', provider: 'gmail', id: sent.id };
+      } catch (err) {
+        console.error('[email] Gmail report failed:', err.message);
+      }
     }
-  }
-
-  if (process.env.RESEND_API_KEY) {
-    try {
-      const sent = await sendViaResend(payload);
-      return { ok: true, mode: 'live', provider: 'resend', id: sent.id };
-    } catch (err) {
-      console.error('[email] Resend report failed for', to, ':', err.message);
-      if (err.restriction) return { ok: true, mode: 'fallback' };
-      throw new Error(err.message || 'Could not send eligibility report email.');
+    if (provider === 'resend' && process.env.RESEND_API_KEY) {
+      try {
+        const sent = await sendViaResend(payload);
+        return { ok: true, mode: 'live', provider: 'resend', id: sent.id };
+      } catch (err) {
+        console.error('[email] Resend report failed for', to, ':', err.message);
+        if (err.restriction) return { ok: true, mode: 'fallback' };
+      }
     }
   }
 

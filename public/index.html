@@ -1992,12 +1992,21 @@
   function api(path, body) {
     var headers = { 'Content-Type': 'application/json' };
     if (authToken) headers['Authorization'] = 'Bearer ' + authToken;
+    var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = controller ? setTimeout(function(){ controller.abort(); }, 45000) : null;
     return fetch(API_BASE + path, {
       method: 'POST',
       headers: headers,
-      body: JSON.stringify(body || {})
+      body: JSON.stringify(body || {}),
+      signal: controller ? controller.signal : undefined
     }).then(function(r){ return r.json().then(function(j){ return Object.assign({ _status: r.status }, j); }); })
-      .catch(function(){ return { error: 'Could not reach the server. Is it running?' }; });
+      .catch(function(err){
+        var msg = (err && err.name === 'AbortError')
+          ? 'Server took too long. The API may be waking up — try again in 30 seconds.'
+          : 'Could not reach the server. Is the API running?';
+        return { error: msg };
+      })
+      .finally(function(){ if (timer) clearTimeout(timer); });
   }
 
   function apiGet(path) {
@@ -2090,8 +2099,10 @@
     loginContactValue = contact;
     var btn = document.getElementById('loginSendBtn');
     btn.disabled = true;
+    btn.textContent = 'Sending…';
     api('/api/auth/send-otp', { contact: contact }).then(function(res) {
       btn.disabled = false;
+      btn.textContent = 'Send OTP';
       if (res.error) { alert(res.error); return; }
       document.getElementById('loginOtpBlock').classList.add('show');
       var demo = document.getElementById('loginOtpDemo');
