@@ -1,5 +1,6 @@
 # Cloudflare — static frontend from /public (assets-only Worker)
-name = "induscadre"
+# Name must match the Cloudflare project name
+name = "private"
 compatibility_date = "2025-01-01"
 
 [assets]
