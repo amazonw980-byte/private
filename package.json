@@ -7,7 +7,8 @@
     "start": "node server/app.js",
     "start:api": "node server/start-api.js",
     "dev": "node --watch server/app.js",
-    "migrate:mysql": "node server/mysql/migrate.js"
+    "migrate:mysql": "node server/mysql/migrate.js",
+    "cf:deploy": "npx wrangler deploy"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1",
