@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+uploads/
+server/*.db
+server/*.db-*
+server/**/*.db
+server/**/*.db-*
+*.log
+.DS_Store
+.vscode/
+.idea/
+public/js/config.local.js

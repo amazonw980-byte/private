@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Eligibility · IndusCadre</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/platform.css">
+</head>
+<body>
+<header class="top"><div class="nav">
+  <a class="brand" href="/">Indus<span>Cadre</span></a>
+  <a href="/courses">Back to courses</a>
+</div></header>
+<main class="wrap" style="max-width:640px">
+  <div class="eyebrow">Assessment</div>
+  <h1>Course eligibility</h1>
+  <p class="lead" id="courseTitle">Loading…</p>
+  <div class="card">
+    <div class="field"><label>Years of relevant experience</label><input type="number" id="years" min="0" max="40" value="2"></div>
+    <div class="field"><label>English level</label>
+      <select id="english"><option value="beginner">Beginner</option><option value="intermediate" selected>Intermediate</option><option value="advanced">Advanced</option><option value="none">Not started</option></select>
+    </div>
+    <div class="field"><label>Target country</label>
+      <select id="country"><option value="Qatar">Qatar</option><option value="UAE">UAE</option><option value="Saudi Arabia">Saudi Arabia</option><option value="Bahrain">Bahrain</option><option value="Oman">Oman</option><option value="Kuwait">Kuwait</option></select>
+    </div>
+    <button class="btn btn-primary" type="button" id="run">Run assessment</button>
+  </div>
+  <div class="card" id="result" style="display:none;margin-top:16px"></div>
+</main>
+<script src="/js/config.deploy.js"></script>
+<script src="/js/config.js"></script>
+<script src="/js/ask-ai.js"></script>
+<script>
+(function(){
+  const token = localStorage.getItem('ic_token');
+  if (!token) { location.href = '/?login=1&next=' + encodeURIComponent(location.pathname + location.search); return; }
+  const slug = new URLSearchParams(location.search).get('course');
+  let course = null;
+  function apiUrl(p){ return (typeof window.icApiUrl === 'function') ? window.icApiUrl(p) : p; }
+  async function boot(){
+    const r = await fetch(apiUrl('/api/courses/by-slug/' + encodeURIComponent(slug)));
+    const d = await r.json();
+    if (!r.ok) { document.getElementById('courseTitle').textContent = d.error; return; }
+    course = d.course;
+    document.getElementById('courseTitle').textContent = course.title;
+  }
+  document.getElementById('run').onclick = async () => {
+    const res = await fetch(apiUrl('/api/courses/eligibility-check'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token },
+      body: JSON.stringify({
+        course_id: course.id,
+        experience_years: document.getElementById('years').value,
+        english_level: document.getElementById('english').value,
+        target_country: document.getElementById('country').value,
+      }),
+    });
+    const data = await res.json();
+    const box = document.getElementById('result');
+    box.style.display = 'block';
+    box.innerHTML = `
+      <h3 style="font-family:var(--font-display);color:var(--deep)">${data.eligible ? 'Ready to enrol' : 'Recommended preparation first'}</h3>
+      <p style="margin:10px 0">${data.recommendation || ''}</p>
+      <ul class="muted">${(data.notes||[]).map(n => '<li>'+n+'</li>').join('')}</ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="/checkout?course=${course.slug}">Enroll Now</a>
+        <a class="btn btn-ghost" href="/services/counselling">Free counselling</a>
+      </div>`;
+  };
+  boot();
+})();
+</script>
+</body>
+</html>

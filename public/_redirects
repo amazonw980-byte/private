@@ -1,0 +1,11 @@
+# Cloudflare Pages / Netlify — SPA-style routes for static hosting
+/mock-test/*    /mock-test/index.html   200
+/tutor/*        /tutor/index.html       200
+/courses        /courses/index.html     200
+/courses/*      /courses/:splat         200
+/checkout       /checkout/index.html    200
+/checkout/*     /checkout/:splat        200
+/services       /services/index.html    200
+/services/*     /services/index.html    200
+/admin          /admin/index.html       200
+/legal/*        /legal/index.html       200

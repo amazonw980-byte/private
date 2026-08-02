@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: induscadre-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run start:api
+    envVars:
+      - key: SERVE_FRONTEND
+        value: "false"
+      - key: NODE_VERSION
+        value: "22"
+      - key: OTP_DEV_MODE
+        value: "false"
+      # Set the rest in the Render dashboard (secrets):
+      # JWT_SECRET, CORS_ORIGINS, FRONTEND_URL, APP_URL,
+      # GEMINI_API_KEY, MYSQL_*, GMAIL_*, etc.

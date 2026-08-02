@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Language Tutor · IndusCadre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tutor/tutor.css">
+</head>
+<body>
+<header class="tu-top" id="siteChrome">
+  <div class="tu-nav">
+    <a class="brand" href="/">Indus<span>Cadre</span></a>
+    <nav class="tu-nav-links">
+      <a href="/tutor" data-nav="home" class="active">Voice Tutor</a>
+      <a href="/tutor/lessons" data-nav="lessons">Lessons</a>
+      <a href="/tutor/chat" data-nav="chat">Chat mode</a>
+      <a href="/courses">Courses</a>
+      <a href="/">Main site</a>
+      <button class="linkish" id="authBtn" type="button">Account</button>
+      <button class="linkish" id="themeBtn" type="button">Theme</button>
+    </nav>
+  </div>
+</header>
+<div class="banner" id="netBanner"></div>
+<main id="app" class="wrap"></main>
+<div class="toast" id="toast" role="status"></div>
+<script src="/js/config.deploy.js"></script>
+<script src="/js/config.js"></script>
+<script src="/tutor/tutor.js"></script>
+<script src="/js/ask-ai.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin · IndusCadre</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/platform.css">
+</head>
+<body>
+<header class="top"><div class="nav">
+  <a class="brand" href="/">Indus<span>Cadre</span></a>
+  <span class="muted">Admin dashboard</span>
+</div></header>
+<main class="wrap" id="app"><p class="muted">Loading…</p></main>
+<script src="/js/config.deploy.js"></script>
+<script src="/js/config.js"></script>
+<script>
+(async function(){
+  const token = localStorage.getItem('ic_token');
+  if (!token) { location.href = '/?login=1&next=/admin'; return; }
+  const apiUrl = (p) => (typeof window.icApiUrl === 'function') ? window.icApiUrl(p) : p;
+  const res = await fetch(apiUrl('/api/admin/dashboard'), { headers: { Authorization: 'Bearer ' + token } });
+  const data = await res.json();
+  if (!res.ok) {
+    document.getElementById('app').innerHTML = '<p>'+(data.error||'Access denied')+'</p><p class="muted">Log in with an admin email. <a href="/?login=1&next=/admin">Log in</a></p>';
+    return;
+  }
+  const me = await fetch(apiUrl('/api/me'), { headers: { Authorization: 'Bearer ' + token } }).then(r => r.json()).catch(() => ({}));
+  const adminName = (me.candidate && me.candidate.email) || 'Admin';
+  const s = data.stats;
+  document.getElementById('app').innerHTML = `
+    <div class="eyebrow">Operations</div>
+    <h1>Admin dashboard</h1>
+    <p class="lead">Signed in as <strong>${adminName}</strong></p>
+    <div class="grid" style="margin:20px 0">
+      <div class="card"><div class="muted">Revenue</div><div class="price">₹${(s.revenue_paise/100).toLocaleString('en-IN')}</div></div>
+      <div class="card"><div class="muted">Active enrolments</div><div class="price">${s.active_enrollments}</div></div>
+      <div class="card"><div class="muted">Paid transactions</div><div class="price">${s.payments_paid}</div></div>
+      <div class="card"><div class="muted">Pending / failed</div><div class="price">${s.pending_payments}</div></div>
+      <div class="card"><div class="muted">Courses</div><div class="price">${s.courses}</div></div>
+    </div>
+    <h2>Popular courses</h2>
+    <div class="card">${(data.popular_courses||[]).map(p=>`<div class="row"><span>${p.title}</span><span>${p.sales} sales</span></div>`).join('')||'<p class="muted">No enrolments yet</p>'}</div>
+    <h2>Recent payments</h2>
+    <div class="card">${(data.recent_payments||[]).map(p=>`<div class="row"><span>${p.invoice_no||'—'} · ${p.title}</span><span>${p.status} · ₹${(p.amount_paise/100).toLocaleString('en-IN')}</span></div>`).join('')||'<p class="muted">None</p>'}</div>
+    <h2>Coupons</h2>
+    <div class="card">${(data.coupons||[]).map(c=>`<div class="row"><span>${c.code}</span><span>${c.used_count}/${c.max_uses||'∞'}</span></div>`).join('')}</div>
+  `;
+})();
+</script>
+</body>
+</html>

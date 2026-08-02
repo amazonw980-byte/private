@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mock Test · IndusCadre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/mock-test/mock-test.css">
+</head>
+<body>
+<header class="mt-top" id="siteChrome">
+  <div class="mt-nav">
+    <a class="brand" href="/">Indus<span>Cadre</span></a>
+    <nav class="mt-nav-links">
+      <a href="/mock-test" data-nav="home" class="active">Mock Test</a>
+      <a href="/mock-test/history" data-nav="history">History</a>
+      <a href="/mock-test/practice" data-nav="practice">Practice</a>
+      <a href="/mock-test/admin" data-nav="admin" id="adminNav" class="hidden">Admin</a>
+      <a href="/">Main site</a>
+      <button class="linkish" id="authBtn" type="button">Account</button>
+    </nav>
+  </div>
+</header>
+<div class="banner" id="netBanner"></div>
+
+<main id="app" class="wrap"></main>
+
+<!-- Exam fullscreen shell -->
+<div class="exam-shell" id="examShell" aria-label="Examination interface">
+  <div class="banner" id="examBanner"></div>
+  <div class="exam-header">
+    <div>
+      <strong id="examNameHdr">Exam</strong>
+      <div style="font-size:12px;opacity:.8" id="examCandHdr"></div>
+    </div>
+    <div class="timer" id="examTimer" aria-live="polite">--:--:--</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <span id="connStatus" style="font-size:12px">Online</span>
+      <span id="warnCount" style="font-size:12px">Warnings: 0</span>
+      <button class="btn btn-sand" type="button" id="btnCalc" style="padding:8px 12px">Calculator</button>
+      <button class="btn btn-ghost" type="button" id="btnInstr" style="padding:8px 12px;color:#fff;border-color:#fff3">Instructions</button>
+      <button class="btn btn-danger" type="button" id="btnSubmit" style="padding:8px 12px">Submit test</button>
+    </div>
+  </div>
+  <div class="exam-body">
+    <div class="exam-main" id="examMain">
+      <div class="watermark" id="wm" aria-hidden="true"></div>
+      <div class="q-card" id="qCard"></div>
+    </div>
+    <aside class="exam-side" id="examSide">
+      <h3 style="font-size:16px;margin-bottom:10px">Question palette</h3>
+      <div class="palette" id="palette" role="navigation" aria-label="Question palette"></div>
+      <div class="legend">
+        <div><i style="background:var(--status-not)"></i>Not visited</div>
+        <div><i style="background:var(--status-visit)"></i>Visited / unanswered</div>
+        <div><i style="background:var(--status-ans)"></i>Answered</div>
+        <div><i style="background:var(--status-mark)"></i>Marked for review</div>
+        <div><i style="background:var(--status-both)"></i>Answered + marked</div>
+      </div>
+      <div style="margin-top:14px;display:flex;flex-direction:column;gap:8px">
+        <button class="btn btn-ghost" type="button" id="btnFont">Font size</button>
+        <button class="btn btn-ghost" type="button" id="btnContrast">High contrast</button>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div class="calc-panel" id="calcPanel">
+  <div class="calc-head" id="calcDrag"><span>Calculator</span><button type="button" id="calcClose" style="background:none;border:none;color:#fff;cursor:pointer">×</button></div>
+  <input class="calc-display" id="calcDisp" readonly value="0" aria-label="Calculator display">
+  <div class="calc-keys" id="calcKeys"></div>
+</div>
+
+<div class="modal-overlay" id="modal">
+  <div class="modal" role="dialog" aria-modal="true">
+    <h3 id="modalTitle">Notice</h3>
+    <p id="modalBody"></p>
+    <div class="modal-actions" id="modalActions"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="/js/config.deploy.js"></script>
+<script src="/js/config.js"></script>
+<script src="/mock-test/mock-test.js"></script>
+</body>
+</html>

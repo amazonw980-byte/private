@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legal · IndusCadre</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/platform.css">
+</head>
+<body>
+<header class="top"><div class="nav"><a class="brand" href="/">Indus<span>Cadre</span></a><a href="/">Home</a></div></header>
+<main class="wrap narrow" id="app" style="max-width:720px"></main>
+<script>
+const pages = {
+  privacy: { t: 'Privacy Policy', b: 'We collect account, eligibility, and learning data to deliver IndusCadre services. We do not sell personal data. Contact apply@induscadre.com for access or deletion requests.' },
+  terms: { t: 'Terms of Service', b: 'By using IndusCadre you agree to use the platform for lawful career preparation. Mock tests and AI tools are educational aids, not official regulator decisions. Enrolment terms apply to paid courses.' },
+  refund: { t: 'Refund Policy', b: 'Course refunds may be requested within 7 days of payment if less than 20% of lessons are completed. Mock-test attempts and completed live sessions are non-refundable. Write to apply@induscadre.com with your invoice number.' }
+};
+const key = location.pathname.split('/').pop().replace('.html','');
+const p = pages[key] || pages.terms;
+document.title = p.t + ' · IndusCadre';
+document.getElementById('app').innerHTML = `<div class="eyebrow">Legal</div><h1>${p.t}</h1><p class="lead">${p.b}</p>`;
+</script>
+</body>
+</html>

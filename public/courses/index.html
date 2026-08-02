@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses · IndusCadre</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/platform.css">
+</head>
+<body>
+<header class="top"><div class="nav">
+  <a class="brand" href="/">Indus<span>Cadre</span></a>
+  <div>
+    <a href="/">Home</a>
+    <a href="/courses">Courses</a>
+    <a href="/tutor">Language Tutor</a>
+    <a href="/mock-test">Mock Tests</a>
+  </div>
+</div></header>
+<main class="wrap">
+  <div class="eyebrow">Learning pathways</div>
+  <h1>Courses for Gulf readiness</h1>
+  <p class="lead">Structured programmes for licensing English, Gulf Arabic, exam prep, and document coaching — with eligibility checks before you enrol.</p>
+  <div class="grid" id="catalog"><div class="card muted">Loading courses…</div></div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="/js/config.deploy.js"></script>
+<script src="/js/config.js"></script>
+<script src="/js/ask-ai.js"></script>
+<script>
+(function(){
+  const token = localStorage.getItem('ic_token');
+  function toast(m){ const t=document.getElementById('toast'); t.textContent=m; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2500); }
+  function needAuth(next){
+    location.href = '/?login=1&next=' + encodeURIComponent(next);
+  }
+  function apiUrl(p){ return (typeof window.icApiUrl === 'function') ? window.icApiUrl(p) : p; }
+  async function load(){
+    const res = await fetch(apiUrl('/api/courses/catalog'));
+    const data = await res.json();
+    const el = document.getElementById('catalog');
+    el.innerHTML = (data.courses||[]).map(c => `
+      <article class="card">
+        <div class="muted">${c.level || ''} · ${c.duration_hours || 0} hrs</div>
+        <h3>${c.title}</h3>
+        <p class="muted">${c.subtitle || ''}</p>
+        <p style="margin-top:10px;font-size:14.5px">${c.description || ''}</p>
+        <div class="price">${c.price_label}${c.mrp_label ? ' <s>'+c.mrp_label+'</s>' : ''}</div>
+        <div class="actions">
+          <button class="btn btn-ghost" type="button" data-elig="${c.id}" data-slug="${c.slug}">Check Eligibility</button>
+          <button class="btn btn-primary" type="button" data-enroll="${c.slug}">Enroll Now</button>
+        </div>
+      </article>
+    `).join('') || '<p>No courses published yet.</p>';
+
+    el.querySelectorAll('[data-enroll]').forEach(b => {
+      b.onclick = () => {
+        if (!token) return needAuth('/checkout?course=' + b.dataset.enroll);
+        location.href = '/checkout?course=' + b.dataset.enroll;
+      };
+    });
+    el.querySelectorAll('[data-elig]').forEach(b => {
+      b.onclick = async () => {
+        if (!token) return needAuth('/courses');
+        location.href = '/courses/eligibility?course=' + b.dataset.slug;
+      };
+    });
+  }
+  load().catch(e => toast(e.message));
+})();
+</script>
+</body>
+</html>

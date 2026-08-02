@@ -1,0 +1,17 @@
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: induscadre_root
+      MYSQL_DATABASE: induscadre
+      MYSQL_USER: induscadre
+      MYSQL_PASSWORD: induscadre
+    ports:
+      - "3306:3306"
+    volumes:
+      - ic_mysql:/var/lib/mysql
+      - ./server/mysql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+
+volumes:
+  ic_mysql:

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout · IndusCadre</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/platform.css">
+</head>
+<body>
+<header class="top"><div class="nav">
+  <a class="brand" href="/">Indus<span>Cadre</span></a>
+  <a href="/courses">Courses</a>
+</div></header>
+<main class="wrap" id="app">
+  <div class="eyebrow">Secure checkout</div>
+  <h1>Complete enrolment</h1>
+  <div class="checkout-grid" id="grid"><p class="muted">Loading…</p></div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="/js/config.deploy.js"></script>
+<script src="/js/config.js"></script>
+<script>
+(function(){
+  const token = localStorage.getItem('ic_token');
+  if (!token) { location.href = '/?login=1&next=' + encodeURIComponent(location.pathname + location.search); return; }
+  const slug = new URLSearchParams(location.search).get('course');
+  let coupon = '';
+  let breakdown = null;
+  let course = null;
+  function apiUrl(p){ return (typeof window.icApiUrl === 'function') ? window.icApiUrl(p) : p; }
+  const toast = (m) => { const t=document.getElementById('toast'); t.textContent=m; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2500); };
+
+  async function quote(){
+    const res = await fetch(apiUrl('/api/courses/checkout/quote'), {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ slug, coupon: coupon || undefined }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || 'Quote failed');
+    course = data.course; breakdown = data.breakdown;
+    render();
+  }
+
+  function render(){
+    const b = breakdown.labels;
+    document.getElementById('grid').innerHTML = `
+      <div>
+        <div class="card">
+          <h2 style="margin-top:0">Billing information</h2>
+          <div class="field"><label>Full name</label><input id="bName" placeholder="Name on invoice"></div>
+          <div class="field"><label>Email</label><input id="bEmail" type="email" placeholder="invoice@email.com"></div>
+          <div class="field"><label>Address</label><textarea id="bAddr" rows="2" placeholder="Billing address"></textarea></div>
+          <div class="field"><label>GSTIN (optional)</label><input id="bGstin" placeholder="If applicable"></div>
+          <div class="field"><label>Payment method</label>
+            <select id="bMethod">
+              <option value="upi">UPI</option>
+              <option value="card">Card</option>
+              <option value="netbanking">Net banking</option>
+            </select>
+          </div>
+          <label style="display:flex;gap:8px;align-items:flex-start;font-size:13.5px;margin:12px 0">
+            <input type="checkbox" id="terms" style="margin-top:4px">
+            <span>I agree to the <a href="/legal/terms" target="_blank">Terms</a> and <a href="/legal/refund" target="_blank">Refund Policy</a>.</span>
+          </label>
+          <button class="btn btn-primary" type="button" id="payBtn">Pay ${b.total}</button>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <h2 style="margin-top:0">Course summary</h2>
+          <p><strong>${course.title}</strong></p>
+          <p class="muted">${course.subtitle || ''}</p>
+          <div class="row"><span>MRP</span><span>${b.mrp}</span></div>
+          <div class="row"><span>Course discount</span><span>- ${b.list_discount}</span></div>
+          <div class="row"><span>Coupon</span><span>- ${b.coupon}</span></div>
+          <div class="row"><span>Taxable</span><span>${b.taxable}</span></div>
+          <div class="row"><span>GST (${breakdown.gst_percent}%)</span><span>${b.gst}</span></div>
+          <div class="row total"><span>Final amount</span><span>${b.total}</span></div>
+          <div class="field" style="margin-top:16px"><label>Coupon code</label>
+            <div style="display:flex;gap:8px">
+              <input id="coupon" placeholder="WELCOME10" value="${coupon}">
+              <button class="btn btn-ghost" type="button" id="apply">Apply</button>
+            </div>
+          </div>
+          <h3 style="margin-top:18px;font-family:var(--font-display);color:var(--deep)">Invoice preview</h3>
+          <p class="muted" style="font-size:13px">Invoice generates after successful payment. Download from the confirmation page.</p>
+        </div>
+      </div>`;
+    document.getElementById('apply').onclick = async () => {
+      coupon = document.getElementById('coupon').value.trim().toUpperCase();
+      try { await quote(); toast('Coupon applied'); } catch(e) { toast(e.message); coupon=''; await quote(); }
+    };
+    document.getElementById('payBtn').onclick = async () => {
+      if (!document.getElementById('terms').checked) return toast('Please accept Terms & Refund Policy.');
+      const billing = {
+        name: document.getElementById('bName').value.trim(),
+        email: document.getElementById('bEmail').value.trim(),
+        address: document.getElementById('bAddr').value.trim(),
+        gstin: document.getElementById('bGstin').value.trim(),
+      };
+      if (!billing.name || !billing.email) return toast('Name and email required.');
+      const res = await fetch(apiUrl('/api/courses/checkout/pay'), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token },
+        body: JSON.stringify({ slug, coupon, billing, method: document.getElementById('bMethod').value }),
+      });
+      const data = await res.json();
+      if (data.status === 'paid') {
+        const invUrl = data.invoice_url
+          ? (data.invoice_url.startsWith('http') ? data.invoice_url : apiUrl(data.invoice_url))
+          : '';
+        location.href = '/checkout/success.html?invoice=' + encodeURIComponent(data.invoice_no) + '&url=' + encodeURIComponent(invUrl);
+      } else location.href = '/checkout/failed.html';
+    };
+  }
+  quote().catch(e => { document.getElementById('grid').innerHTML = '<p>'+e.message+'</p>'; });
+})();
+</script>
+</body>
+</html>

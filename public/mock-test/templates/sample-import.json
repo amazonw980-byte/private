@@ -1,0 +1,24 @@
+[
+  {
+    "exam": "qatar-nursing-prometric-mock",
+    "country": "Qatar",
+    "profession": "Nurse",
+    "job_role": "Ward Nurse",
+    "subject": "Fundamentals of Nursing",
+    "topic": "Vital Signs",
+    "question_type": "single_choice",
+    "question_text": "Which blood-pressure reading is considered hypertensive crisis and needs urgent escalation?",
+    "option_a": "118/76 mmHg",
+    "option_b": "128/82 mmHg",
+    "option_c": "190/120 mmHg",
+    "option_d": "110/70 mmHg",
+    "option_e": "",
+    "correct_answer": "C",
+    "explanation": "Severe elevations such as ≥180/120 with end-organ risk require urgent escalation.",
+    "difficulty": "medium",
+    "marks": 1,
+    "negative_marks": 0.25,
+    "source_year": "2023",
+    "source_exam": "Nursing licensing prep"
+  }
+]

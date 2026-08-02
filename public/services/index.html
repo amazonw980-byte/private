@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services · IndusCadre</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/platform.css">
+</head>
+<body>
+<header class="top"><div class="nav">
+  <a class="brand" href="/">Indus<span>Cadre</span></a>
+  <div>
+    <a href="/services/counselling">Counselling</a>
+    <a href="/services/eligibility-test">Eligibility Test</a>
+    <a href="/services/coaching">Coaching</a>
+    <a href="/mock-test">Mock Tests</a>
+    <a href="/tutor">AI Tutor</a>
+  </div>
+</div></header>
+<main class="wrap" id="app"></main>
+<script src="/js/ask-ai.js"></script>
+<script>
+(function(){
+  const pages = {
+    counselling: {
+      title: 'Free Guided Counselling',
+      eyebrow: 'What we do',
+      lead: 'A structured conversation to map your degree, experience, and destination — then a clear next step.',
+      benefits: ['One-to-one pathway review','Country and profession fit','Transparent prep timeline','No sales pressure'],
+      process: ['Share your background','Review regulator expectations','Identify language and exam gaps','Leave with a written next-step plan'],
+      faqs: [
+        ['Is counselling really free?','Yes. The guided session is free. Paid programmes are optional and priced before you enrol.'],
+        ['Who is it for?','Nurses, pharmacists, allied health professionals, and related roles exploring Gulf licensing.']
+      ],
+      cta: { label: 'Book counselling', href: '/?login=1&next=/' }
+    },
+    'eligibility-test': {
+      title: 'Language & Pathway Eligibility',
+      eyebrow: 'What we do',
+      lead: 'A professional assessment of where you stand for licensing English and Gulf pathway readiness.',
+      benefits: ['Clear readiness snapshot','Course recommendations','Honest gap list','Links to enrolment when ready'],
+      process: ['Create your account','Complete the eligibility form','Review results','Choose counselling or a course'],
+      faqs: [
+        ['Does this replace the regulator?','No. It is guidance based on published criteria, not an official licence decision.']
+      ],
+      cta: { label: 'Start eligibility check', href: '/?login=1&next=/' }
+    },
+    coaching: {
+      title: 'Coaching Programmes',
+      eyebrow: 'What we do',
+      lead: 'Paced coaching for OET/IELTS, Prometric-style exams, and document readiness.',
+      benefits: ['Healthcare-focused content','Practice under timed conditions','Mentor feedback','Progress tracking'],
+      process: ['Choose a course','Check eligibility','Enrol and pay','Follow chapter lessons and mocks'],
+      faqs: [
+        ['Can I switch courses?','Contact support within the refund window listed in the Refund Policy.']
+      ],
+      cta: { label: 'View courses', href: '/courses' }
+    },
+    'mock-tests': {
+      title: 'Mock Tests',
+      eyebrow: 'What we do',
+      lead: 'Computer-based practice exams with timers, palettes, and review analytics.',
+      benefits: ['Exam-like interface','Performance analytics','Practice mode','Admin-curated banks'],
+      process: ['Log in','Choose your exam','Complete the timed attempt','Review results'],
+      faqs: [['Is this the official exam?','No. It is preparation only and not affiliated with Prometric or any regulator.']],
+      cta: { label: 'Open Mock Test centre', href: '/mock-test' }
+    },
+    'ai-tutor': {
+      title: 'AI Language Tutor',
+      eyebrow: 'What we do',
+      lead: 'Voice-first tutoring for Gulf Arabic and English, taught through your native language.',
+      benefits: ['Personal roadmap','Speaking practice','Pronunciation feedback','Job-specific vocabulary'],
+      process: ['Complete onboarding','Short assessment chat','Follow your lesson roadmap','Practice in voice mode'],
+      faqs: [['Is this a translator?','No. The tutor teaches step by step like a patient human teacher.']],
+      cta: { label: 'Start Language Tutor', href: '/tutor' }
+    }
+  };
+
+  const path = location.pathname.replace(/\/$/, '');
+  const key = path.split('/').pop();
+  const p = pages[key] || pages.counselling;
+  document.title = p.title + ' · IndusCadre';
+  document.getElementById('app').innerHTML = `
+    <div class="eyebrow">${p.eyebrow}</div>
+    <h1>${p.title}</h1>
+    <p class="lead">${p.lead}</p>
+    <h2>Benefits</h2>
+    <div class="grid">${p.benefits.map(b => `<div class="card"><h3 style="font-size:18px">${b}</h3></div>`).join('')}</div>
+    <h2>Process</h2>
+    <div class="steps">${p.process.map((s,i) => `<div class="step"><div class="n">${i+1}</div><div><strong>${s}</strong></div></div>`).join('')}</div>
+    <h2>FAQs</h2>
+    <div class="faq">${p.faqs.map(([q,a]) => `<details><summary>${q}</summary><p class="muted" style="margin-top:8px">${a}</p></details>`).join('')}</div>
+    <div class="cta-band">
+      <h2 style="color:#fff;margin:0 0 8px">Ready when you are</h2>
+      <p style="opacity:.85;margin:0">Professional guidance — no urgency tactics, clear next steps.</p>
+      <a class="btn btn-sand" href="${p.cta.href}">${p.cta.label}</a>
+    </div>`;
+})();
+</script>
+</body>
+</html>

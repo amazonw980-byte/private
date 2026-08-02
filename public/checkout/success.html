@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment successful · IndusCadre</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/platform.css">
+</head>
+<body>
+<main class="wrap" style="max-width:560px;text-align:center;padding-top:80px">
+  <div class="eyebrow">Order confirmed</div>
+  <h1>Payment successful</h1>
+  <p class="lead" id="msg">Your enrolment is active. Download your invoice below.</p>
+  <div class="actions" style="justify-content:center">
+    <a class="btn btn-primary" id="inv" href="#">Download invoice</a>
+    <a class="btn btn-ghost" href="/courses">Back to courses</a>
+  </div>
+</main>
+<script>
+const q = new URLSearchParams(location.search);
+document.getElementById('msg').textContent = 'Invoice ' + (q.get('invoice') || '') + ' — enrolment confirmed.';
+const url = q.get('url');
+const a = document.getElementById('inv');
+if (url) a.href = url; else a.style.display = 'none';
+</script>
+</body>
+</html>
