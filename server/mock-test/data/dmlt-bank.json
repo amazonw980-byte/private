@@ -1,0 +1,3673 @@
+{
+  "source": "DMLT Questions With Answers.xlsx",
+  "questions": [
+    {
+      "subject": "DMLT",
+      "questionText": "Which medium is typically used for embedding tissue after processing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Paraffin wax",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Alcohol",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Xylene",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Formalin",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Paraffin wax",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which of the following is correct sequence of steps in tissue processing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fixation → Dehydration → Clearing → Embedding",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Fixation → Clearing → Dehydration → Embedding",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Dehydration → Fixation → Clearing → Embedding",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Clearing → Fixation → Dehydration → Embedding",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Fixation → Dehydration → Clearing → Embedding",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What is primary purpose of tissue processing in histopathology?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Remove water and prepare tissue for sectioning",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Stain the tissue",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Measure tissue weight",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Preserve color only",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Remove water and prepare tissue for sectioning",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which staining technique is used to visualize collagen fibers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Masson's trichrome",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Gram stain",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Ziehl–Neelsen stain",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Leishman stain",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Masson's trichrome",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What is the primary fixative used in histopathology?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10% Neutral buffered formalin",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Methanol",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Acetone",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Saline",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: 10% Neutral buffered formalin",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which stain is commonly used to highlight nuclei in histopathological samples?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hematoxylin",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Eosin",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Safranin",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Methylene blue",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Hematoxylin",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What is the main gas found in the air we breathe?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nitrogen",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Oxygen",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Carbon dioxide",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Nitrogen",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "In chemistry, molarity is defined as:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Moles of solute per liter of solution",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Moles of solvent per liter",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Grams of solute per liter",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Moles of solute per kilogram of solvent",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Moles of solute per liter of solution",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which of the following is test used for the Starch ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iodine test",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Benedict's test",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Biuret test",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Sudan III test",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Iodine test",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which Elements is Essential For making Haemoglobin ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iron",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Calcium",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Sodium",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Potassium",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Iron",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which Subatomic particle is found in the nucleus",
+      "options": [
+        {
+          "label": "A",
+          "text": "Proton",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Electron",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Photon",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Positron",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Proton",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What is the formula of sulfuric acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂SO₄",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "HCl",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "HNO₃",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "CH₃COOH",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: H₂SO₄",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which instrument is used to measure pH?",
+      "options": [
+        {
+          "label": "A",
+          "text": "pH meter",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Thermometer",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Barometer",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Colorimeter",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: pH meter",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which of the following is an acid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrochloric acid",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Sodium hydroxide",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Ammonia",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Calcium hydroxide",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Hydrochloric acid",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "The atomic number of carbon is:",
+      "options": [
+        {
+          "label": "A",
+          "text": "6",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "14",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: 6",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which of the following is NOT a state of matter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Energy",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Solid",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Liquid",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Gas",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Energy",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which particle has a negative charge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electron",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Proton",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Neutron",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Alpha particle",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Electron",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which of the following is a base?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sodium hydroxide",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Hydrochloric acid",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Sulfuric acid",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Acetic acid",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Sodium hydroxide",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which bond is present in NaCl (table salt)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ionic bond",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Covalent bond",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Hydrogen bond",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Metallic bond",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Ionic bond",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which of these is a chemical change?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rusting of iron",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Melting of ice",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Boiling of water",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Breaking glass",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Rusting of iron",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Water is a compound made up of:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hydrogen and Oxygen",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Hydrogen and Nitrogen",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Oxygen and Carbon",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen and Carbon",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Hydrogen and Oxygen",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which of the following is a noble gas?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Helium",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Oxygen",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Nitrogen",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Helium",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What is the pH of a neutral solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "14",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: 7",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What is the chemical symbol for Sodium?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Na",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "S",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "So",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "K",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Na",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which of the following is the smallest unit of matter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Atom",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Molecule",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Cell",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Electron",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Atom",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Mention any 4 disease which may affect a human being?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tuberculosis, Diabetes, Malaria, Dengue",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Only diabetes",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Only malaria",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Only dengue",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Tuberculosis, Diabetes, Malaria, Dengue",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What do you understand by Immunity?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ability of the body to resist disease",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Digestion of food",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Formation of blood",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Movement of muscles",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Ability of the body to resist disease",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Full form of ICU is?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Intensive Care Unit",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Internal Care Unit",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Immediate Care Unit",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Integrated Care Unit",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Intensive Care Unit",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Who discovered the Polio vaccine?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Jonas Salk",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Louis Pasteur",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Edward Jenner",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Alexander Fleming",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Jonas Salk",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "After chewing, food passes through ________?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Esophagus",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Trachea",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Stomach",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Intestine",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Esophagus",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What is the normal temperature of Human body?",
+      "options": [
+        {
+          "label": "A",
+          "text": "37°C",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "35°C",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "39°C",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "40°C",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: 37°C",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What is the opposite word of 'open'?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Close",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Start",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Begin",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Unlock",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Close",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What do you understand by health?",
+      "options": [
+        {
+          "label": "A",
+          "text": "State of physical, mental and social well-being",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Absence of fever only",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Ability to work only",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Taking medicines daily",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: State of physical, mental and social well-being",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Blood sugar levels are high in",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diabetes mellitus",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Anemia",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Hypertension",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Asthma",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Diabetes mellitus",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Why hand washing is necessary for us?",
+      "options": [
+        {
+          "label": "A",
+          "text": "To remove germs and prevent infection",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "To increase height",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "To improve eyesight",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "To reduce hunger",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: To remove germs and prevent infection",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "What is Excretion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Removal of waste products from the body",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Digestion of food",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Formation of blood",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Breathing process",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Removal of waste products from the body",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Write down the name of the gases which are in air, also mention the gases in the exhaled air?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Air: Nitrogen, Oxygen, Carbon dioxide; Exhaled air: more Carbon dioxide, less Oxygen",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Only oxygen",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Only nitrogen",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Only carbon dioxide",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Air: Nitrogen, Oxygen, Carbon dioxide; Exhaled air: more Carbon dioxide, less Oxygen",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Plants prepare their own food in the presence of ________?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sunlight",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Moonlight",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Darkness",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Water only",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Sunlight",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "As a first aid Responder you first need to assess the scene?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, for safety",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "No",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "After treatment",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Only if unconscious",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Yes, for safety",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Platelets are",
+      "options": [
+        {
+          "label": "A",
+          "text": "Blood cells that help in clotting",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Cells carrying oxygen",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "White blood cells",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Nerve cells",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Blood cells that help in clotting",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Concentration of Oxygen in the Environment?",
+      "options": [
+        {
+          "label": "A",
+          "text": "21%",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "10%",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "50%",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "78%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: 21%",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Which structure connects muscles to bones?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tendon",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Ligament",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Cartilage",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Joint",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Tendon",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "The Red color of blood is due to the presence of ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hemoglobin",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Platelets",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Plasma",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Calcium",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Hemoglobin",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "How many Chromosomes in Human body?",
+      "options": [
+        {
+          "label": "A",
+          "text": "46",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "23",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "44",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "48",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: 46",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "DMLT",
+      "questionText": "Who is the Universal Donor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "O negative",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "AB positive",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "A positive",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "B negative",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: O negative",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "The production of X-rays depends on which factor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tube voltage (kVp)",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Room temperature",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Patient weight",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Film size",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Tube voltage (kVp)",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "The number of waves passing a point in a unit time is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Frequency",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Amplitude",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Velocity",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Wavelength",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Frequency",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "X-rays are produced by",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sudden deceleration of electrons",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Heating the tube",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Magnetism",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Chemical reaction",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Sudden deceleration of electrons",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "In an X-ray tube, how much electron energy is converted into X-rays?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1%",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "10%",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "50%",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "99%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: 1%",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "The shell closest to the atomic nucleus is",
+      "options": [
+        {
+          "label": "A",
+          "text": "K shell",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "L shell",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "M shell",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "N shell",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: K shell",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "If an X-ray photon has maximum wavelength, its energy will be",
+      "options": [
+        {
+          "label": "A",
+          "text": "Minimum",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Maximum",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Average",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Zero",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Minimum",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "The photoelectric effect is based on conservation of",
+      "options": [
+        {
+          "label": "A",
+          "text": "Energy",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Mass",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Charge",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Momentum",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Energy",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Wave theory of light does not explain",
+      "options": [
+        {
+          "label": "A",
+          "text": "Photoelectric effect",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Reflection",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Refraction",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Interference",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Photoelectric effect",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "A cathode ray consists of",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electrons",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Protons",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Neutrons",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Photons",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Electrons",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "A photoelectric cell is a device which",
+      "options": [
+        {
+          "label": "A",
+          "text": "Converts light into electricity",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Produces X-rays",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Measures temperature",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Stores charge",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Converts light into electricity",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Strontium-90 is used for treatment of",
+      "options": [
+        {
+          "label": "A",
+          "text": "Eye diseases",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Diabetes",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Fracture",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Tuberculosis",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Eye diseases",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Ultrasound is a",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mechanical wave",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Electromagnetic wave",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Light wave",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Radio wave",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Mechanical wave",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Which waves are responsible for earthquakes and volcanic eruptions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Seismic waves",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Sound waves",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Radio waves",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "X-rays",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Seismic waves",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Formation of positive and negative ions is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ionization",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Excitation",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Radiation",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Fusion",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Ionization",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Energy required to remove an electron from orbit is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Binding energy",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Kinetic energy",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Potential energy",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Nuclear energy",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Binding energy",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Electrostatic attraction holding electrons in orbit is due to",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nucleus",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Neutrons",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Electrons",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Photons",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Nucleus",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Half-life is 30 days; remaining amount after 90 days",
+      "options": [
+        {
+          "label": "A",
+          "text": "1/8",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "1/2",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "1/4",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "1/16",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: 1/8",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "India has the largest reserve of which radioactive metal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Thorium",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Uranium",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Radium",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Plutonium",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Thorium",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Radio carbon dating is used",
+      "options": [
+        {
+          "label": "A",
+          "text": "To determine age of fossils",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Treat cancer",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Measure temperature",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Measure pressure",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: To determine age of fossils",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "An alpha particle is same as",
+      "options": [
+        {
+          "label": "A",
+          "text": "Helium nucleus",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Electron",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Proton",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Neutron",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Helium nucleus",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Equal concentration inside and outside the cell is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Isotonic",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Hypotonic",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Hypertonic",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Neutral",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Isotonic",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Organelle responsible for protein synthesis",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ribosome",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Mitochondria",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Nucleus",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Lysosome",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Ribosome",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "What is homeostasis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Maintenance of internal environment",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Digestion",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Respiration",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Growth",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Maintenance of internal environment",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Which system defends against infections?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Immune system",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Digestive system",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Respiratory system",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Circulatory system",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Immune system",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Powerhouse of the cell",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mitochondria",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Nucleus",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Golgi body",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Ribosome",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Mitochondria",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Chemical name of bleaching powder",
+      "options": [
+        {
+          "label": "A",
+          "text": "Calcium oxychloride",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Calcium chloride",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Sodium hypochlorite",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Calcium carbonate",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Calcium oxychloride",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Osteology is the study of",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bones",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Muscles",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Nerves",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Joints",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Bones",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Penicillin is obtained from",
+      "options": [
+        {
+          "label": "A",
+          "text": "Fungus",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Bacteria",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Plant",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Animal",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Fungus",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Basic building blocks of the body are",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cells",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Tissues",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Organs",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Bones",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Cells",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Radium was discovered by",
+      "options": [
+        {
+          "label": "A",
+          "text": "Marie Curie",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Rutherford",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Roentgen",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Bohr",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Marie Curie",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Thermometer was invented by",
+      "options": [
+        {
+          "label": "A",
+          "text": "Galileo",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Newton",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Fahrenheit",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Celsius",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Galileo",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Instrument measuring earthquake intensity",
+      "options": [
+        {
+          "label": "A",
+          "text": "Seismograph",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Barometer",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Thermometer",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Hygrometer",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Seismograph",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Oncology is the study of",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cancer",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Bones",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Blood",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Heart",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Cancer",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Liquid mercury is",
+      "options": [
+        {
+          "label": "A",
+          "text": "A metal",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "A non-metal",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Gas",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Salt",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: A metal",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Cells called soldiers of the body",
+      "options": [
+        {
+          "label": "A",
+          "text": "White blood cells",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Red blood cells",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Platelets",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Nerve cells",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: White blood cells",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Chloroform can be used as",
+      "options": [
+        {
+          "label": "A",
+          "text": "Anesthetic",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Antibiotic",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Disinfectant",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Vaccine",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Anesthetic",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Housefly spreads",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diseases",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Oxygen",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Heat",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Water",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Diseases",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Maximum number of electrons in principal shell",
+      "options": [
+        {
+          "label": "A",
+          "text": "2n²",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "n²",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "2n",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "n",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: 2n²",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Colour of light is related to",
+      "options": [
+        {
+          "label": "A",
+          "text": "Wavelength",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Speed",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Intensity",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Amplitude",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Wavelength",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Pencil is made up of",
+      "options": [
+        {
+          "label": "A",
+          "text": "Graphite",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Lead",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Carbon dioxide",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Coal",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Graphite",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Gas filled in electric bulb",
+      "options": [
+        {
+          "label": "A",
+          "text": "Argon",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Oxygen",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Nitrogen",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Argon",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Chemical formula of water",
+      "options": [
+        {
+          "label": "A",
+          "text": "H₂O",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "CO₂",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "NaCl",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "O₂",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: H₂O",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Soda water contains",
+      "options": [
+        {
+          "label": "A",
+          "text": "Carbon dioxide",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Oxygen",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Nitrogen",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Hydrogen",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Carbon dioxide",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Electric bulb filament is made of",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tungsten",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Copper",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Iron",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Aluminium",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Tungsten",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Anemia is caused by deficiency of",
+      "options": [
+        {
+          "label": "A",
+          "text": "Iron",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Calcium",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Iodine",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Vitamin C",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Iron",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Producer of ecosystem",
+      "options": [
+        {
+          "label": "A",
+          "text": "Green plants",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Animals",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Fungi",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Bacteria",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Green plants",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Metal easily cut by knife",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sodium",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Iron",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Copper",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Silver",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Sodium",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Most digestion occurs in",
+      "options": [
+        {
+          "label": "A",
+          "text": "Small intestine",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Stomach",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Large intestine",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Mouth",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Small intestine",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Process of human breathing",
+      "options": [
+        {
+          "label": "A",
+          "text": "Respiration",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Digestion",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Circulation",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Excretion",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Respiration",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Discovery of radioactivity",
+      "options": [
+        {
+          "label": "A",
+          "text": "Henri Becquerel",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Marie Curie",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Roentgen",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Rutherford",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Henri Becquerel",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Discovery of X-rays by",
+      "options": [
+        {
+          "label": "A",
+          "text": "W. C. Roentgen",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Becquerel",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Bohr",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Einstein",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: W. C. Roentgen",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Domestication of hens is called",
+      "options": [
+        {
+          "label": "A",
+          "text": "Poultry",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Dairy",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Apiculture",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Pisciculture",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Poultry",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Scientific name of humans",
+      "options": [
+        {
+          "label": "A",
+          "text": "Homo sapiens",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Homo erectus",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Pan troglodytes",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Australopithecus",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Homo sapiens",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Juice secreted by gall bladder",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bile",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Saliva",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Pancreatic juice",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Gastric juice",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Bile",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Device used for measuring air pressure",
+      "options": [
+        {
+          "label": "A",
+          "text": "Barometer",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Manometer",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Thermometer",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Hygrometer",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Barometer",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Disease caused by dog bite",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rabies",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Malaria",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Dengue",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Typhoid",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Rabies",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Part of body most affected by rabies",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nervous system",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Liver",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Lungs",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Kidney",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Nervous system",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "SI unit of potential difference",
+      "options": [
+        {
+          "label": "A",
+          "text": "Volt",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Ampere",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Ohm",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Watt",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Volt",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "SI unit of electric current",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ampere",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Volt",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Ohm",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Coulomb",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Ampere",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Most ductile metal",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gold",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Silver",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Copper",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Aluminium",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Gold",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Chemical formula of benzene",
+      "options": [
+        {
+          "label": "A",
+          "text": "C₆H₆",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "C₂H₆",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "CH₄",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "C₆H₁₂",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: C₆H₆",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "SI unit of electric charge",
+      "options": [
+        {
+          "label": "A",
+          "text": "Coulomb",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Ampere",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Volt",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Ohm",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Coulomb",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Other name of Newton's first law",
+      "options": [
+        {
+          "label": "A",
+          "text": "Law of inertia",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Law of acceleration",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Law of action and reaction",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Law of gravitation",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Law of inertia",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Which enzyme is not present in stomach?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ptyalin",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Pepsin",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Rennin",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Lipase",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Ptyalin",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "pH value of water",
+      "options": [
+        {
+          "label": "A",
+          "text": "7",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "14",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: 7",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "SI unit of frequency",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hertz",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Volt",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Ampere",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Joule",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Hertz",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Compound used in hand sanitizer",
+      "options": [
+        {
+          "label": "A",
+          "text": "Alcohol",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Chlorine",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Iodine",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Ammonia",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Alcohol",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Magnetic lines are produced from",
+      "options": [
+        {
+          "label": "A",
+          "text": "Magnet",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Battery",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Wire",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Bulb",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Magnet",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "A magnet has",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two poles",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "One pole",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Three poles",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Four poles",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Two poles",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Not an example of biomass energy source",
+      "options": [
+        {
+          "label": "A",
+          "text": "Coal",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Wood",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Cow dung",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Crop waste",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Coal",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Geothermal energy is produced by",
+      "options": [
+        {
+          "label": "A",
+          "text": "Heat of the earth",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Sunlight",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Wind",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Water",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Heat of the earth",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Study of X-rays is known as",
+      "options": [
+        {
+          "label": "A",
+          "text": "Radiology",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Cardiology",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Neurology",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Oncology",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Radiology",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Blood flows from heart to organs through",
+      "options": [
+        {
+          "label": "A",
+          "text": "Arteries",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Veins",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Capillaries",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Lymph vessels",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Arteries",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "When should one wash hands?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Before and after eating",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Only in morning",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Only after sleeping",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Only before bathing",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Before and after eating",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Bone that protects the brain",
+      "options": [
+        {
+          "label": "A",
+          "text": "Skull",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Femur",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Ribs",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Vertebrae",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Skull",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Function of hemoglobin",
+      "options": [
+        {
+          "label": "A",
+          "text": "Transport oxygen",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Digest food",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Clot blood",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Fight infection",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Transport oxygen",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Which is not a function of bones?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Digestion",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Support",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Protection",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Movement",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Digestion",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Fibrous tissue connecting muscle to bone",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tendon",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Ligament",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Cartilage",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Joint",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Tendon",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "The sternum is located in the",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chest",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Back",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Leg",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Arm",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Chest",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Place where two bones meet to form a movable part",
+      "options": [
+        {
+          "label": "A",
+          "text": "Joint",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Tendon",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Ligament",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Cartilage",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Joint",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "The skeleton is the ________ of the body.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Framework",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Muscle",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Skin",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Organ",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Framework",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "New method of radiography is",
+      "options": [
+        {
+          "label": "A",
+          "text": "Digital radiography",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Film radiography",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "CT",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "MRI",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Digital radiography",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Force causing a person to fall from height",
+      "options": [
+        {
+          "label": "A",
+          "text": "Gravity",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Friction",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Magnetism",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Pressure",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Gravity",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Leaves are green due to",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chlorophyll",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Hemoglobin",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Melanin",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Carotene",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Chlorophyll",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Which burns in air and oxygen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Magnesium",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Copper",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Silver",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Gold",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Magnesium",
+      "difficulty": "medium"
+    },
+    {
+      "subject": "Radiology Technical",
+      "questionText": "Which is a good habit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Regular hand washing",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "Smoking",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "Littering",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "Skipping meals",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Correct answer: Regular hand washing",
+      "difficulty": "medium"
+    }
+  ]
+}

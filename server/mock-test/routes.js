@@ -6,11 +6,17 @@ import { Router } from 'express';
 import { randomUUID } from 'crypto';
 import db from './schema.js';
 import { seedMockTestIfEmpty } from './seed.js';
+import { importDmltBank } from './import-dmlt.js';
 import { generateAttemptQuestions, toCandidateQuestion } from './generator.js';
 import { scoreAttempt, gradeAnswer } from './scoring.js';
 import { generateQuestionsWithGemini } from './gemini-q.js';
 
 seedMockTestIfEmpty();
+try {
+  importDmltBank();
+} catch (err) {
+  console.warn('[mock-test] DMLT import skipped:', err.message);
+}
 
 export function createMockTestRouter({ requireAuth, requireAdmin, optionalAuth }) {
   const router = Router();
